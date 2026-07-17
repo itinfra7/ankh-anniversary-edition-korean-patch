@@ -1,0 +1,50 @@
+<?xml version="1.0" ?>
+<GUIScheme Name="TaharezDemo">
+	<Imageset Name="TaharezLook" Filename="TaharezImageset.xml" />
+
+	<Font Name="ElectedOffice-20" Filename="elected_office-20.font.xml" />
+	<Font Name="ElectedOffice-36" Filename="elected_office-36.font.xml" />
+	<Font Name="ElectedOffice-36_outline" Filename="elected_office-36_outline.font.xml" />
+	<Font Name="ElectedOffice-36_gameplay" Filename="elected_office-36_gameplay.font.xml" />
+	<Font Name="ElectedOffice-36_gameplay_outline" Filename="elected_office-36_gameplay_outline.font.xml" />
+
+	<Font Name="Hansa-40" Filename="hansa-40.font.xml" />
+	<Font Name="Hansa-40_outline" Filename="hansa-40_outline.font.xml" />
+
+	<Font Name="Tahoma-8" Filename="tahoma-8.font.xml" />
+	<Font Name="Lucida-13" Filename="lucida-13.font.xml" />
+	<Font Name="Tahoma-11" Filename="tahoma-11-ttf.font.xml" />
+
+        <WindowSet Filename="CEGUITaharezLook">
+		<WindowFactory Name="TaharezLook/AlternateProgressBar" />
+		<WindowFactory Name="TaharezLook/Button" />
+		<WindowFactory Name="TaharezLook/Checkbox" />
+		<WindowFactory Name="TaharezLook/CloseButton" />
+		<WindowFactory Name="TaharezLook/Combobox" />
+		<WindowFactory Name="TaharezLook/ComboDropList" />
+		<WindowFactory Name="TaharezLook/ComboEditbox" />
+		<WindowFactory Name="TaharezLook/Editbox" />
+		<WindowFactory Name="TaharezLook/FrameWindow" />
+		<WindowFactory Name="TaharezLook/LargeVerticalScrollbar" />
+		<WindowFactory Name="TaharezLook/LargeVerticalScrollbarThumb" />
+		<WindowFactory Name="TaharezLook/Listbox" />
+		<WindowFactory Name="TaharezLook/ListHeader" />
+		<WindowFactory Name="TaharezLook/ListHeaderSegment" />
+		<WindowFactory Name="TaharezLook/HorizontalScrollbar" />
+		<WindowFactory Name="TaharezLook/HorizontalScrollbarThumb" />
+		<WindowFactory Name="TaharezLook/MultiColumnList" />
+		<WindowFactory Name="TaharezLook/MultiLineEditbox" />
+		<WindowFactory Name="TaharezLook/ProgressBar" />
+		<WindowFactory Name="TaharezLook/RadioButton" />
+		<WindowFactory Name="TaharezLook/Slider" />
+		<WindowFactory Name="TaharezLook/SliderThumb" />
+		<WindowFactory Name="TaharezLook/StaticImage" />
+		<WindowFactory Name="TaharezLook/StaticText" />
+		<WindowFactory Name="TaharezLook/TabButton" />
+		<WindowFactory Name="TaharezLook/TabControl" />
+		<WindowFactory Name="TaharezLook/TabPane" />
+		<WindowFactory Name="TaharezLook/Titlebar" />
+		<WindowFactory Name="TaharezLook/VerticalScrollbar" />
+		<WindowFactory Name="TaharezLook/VerticalScrollbarThumb" />
+	</WindowSet>
+</GUIScheme>
