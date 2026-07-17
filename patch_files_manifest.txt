@@ -6,8 +6,15 @@ bin\release\PinaCore.dll
 bin\release\RenderSystem_Direct3D9.dll
 media\ankhEnglishStringTable.bin
 media\conversations\english\conversations.bin
+media\conversations\english\speech\CFG_IACTOR_HOME_WINDOW_CLOSED_B_LOOKAT.ogg
+media\conversations\english\speech\CFG_IACTOR_SPHINX_OUTSIDE_STALL_JAR_PICKUP.ogg
+media\conversations\english\speech\ID_FEEDBACK_THIS_IS_NO_CAMEL.ogg
+media\conversations\english\speech\ID_NO.ogg
+media\conversations\english\speech\ID_ROPE_TOO_SHORT.ogg
+media\conversations\english\thara\CFG_ANIMOBJ_PALACE_GARDEN_CRANK_LOOKAT_THARA.ogg
 media\cutscenes.bin
 media\lua\AnkhIntro.lua
+media\lua\AnkhQuest_Global.lua
 media\shared\cegui\credits\credits_english.xml
 media\shared\cegui\fonts\elected_office-20.font.xml
 media\shared\cegui\fonts\elected_office-36.font.xml
