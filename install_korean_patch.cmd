@@ -2,7 +2,7 @@
 setlocal EnableExtensions DisableDelayedExpansion
 chcp 65001 >nul
 
-set "PATCH_VERSION=1.2.1"
+set "PATCH_VERSION=1.2.2"
 set "SCRIPT_DIR=%~dp0"
 set "PATCH_ROOT=%SCRIPT_DIR%patch_files"
 set "MANIFEST=%SCRIPT_DIR%patch_files_manifest.txt"
